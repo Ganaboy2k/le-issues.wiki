@@ -1,6 +1,4 @@
-# Frequently Asked Questions
-
-## Dark Souls 2 Lighting Engine
+# Dark Souls 2 Lighting Engine
 
 ### Where can I report issues?
 If you encounter any issues, please consult this FAQ first and then if it isn't of any help you may refer to #le-issues. Before creating a new report please check that your issue hasn't been reported already.
@@ -79,6 +77,6 @@ Latest build of LE has 2 user settings file which come with the rar.
 2. Flip model disabled, 80% UI Size and AMD FSR Enabled.
 Rename one file of choice to `ds2le_user_settings.ini` and paste it in your game folder. 
 
-## Dark Souls 3 Lighting Engine
+# Dark Souls 3 Lighting Engine
 
 TODO
