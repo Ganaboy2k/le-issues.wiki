@@ -1,4 +1,4 @@
-# Dark Souls 2 Lighting Engine
+# Common
 
 ### Where can I report issues?
 If you encounter any issues, please consult this FAQ first and then if it isn't of any help you may refer to the [Issues](https://github.com/juicermv/le-issues/issues) tab. Before creating a new report please check that your issue hasn't been reported already.
@@ -6,27 +6,29 @@ If you encounter any issues, please consult this FAQ first and then if it isn't 
 ### Does LE work on pirated copies of the game?
 No.
 
-### Does LE support vanilla Dark Souls 2?
-No, only SOTFS.
-
-### Does LE support downgraded versions of SOTFS?**
-For best compatbility please use the latest version from Steam.
-
 ### How Do I install LE?
-Simply download the latest release from #beta-releases-le and extract it into your `Game` folder. Make sure to back up your `shader` folder beforehand.
+You can find the [[installation instructions]] here in the wiki.
 
 ### How do I update the mod?
 When updating to a new version of the lighting engine. Always make sure to delete the `shader`  folder and the `dxgi.dll` file from your `Game` folder. Then extract the new version into your `Game` folder. 
-If you have a custom lighting setup, make sure you don't extract the `ds2le_atmosphere_presets` dir from the archive. 
-
-### I am encountering flickering on the screen. Especially in bright spots. How do I fix it?
-This can be caused by having overlays enabled like Steam or Geforce Experience enabled. Disabling those should help fix the issue, the mod is currently only compatible with OBS.
+If you have a custom lighting setup, make sure you don't extract the `ds2/3le_atmosphere_presets` dir from the archive. 
 
 ### Does the mod support HDR?
 Yes! In order to enable HDR do the following:
 * Enable HDR in Windows 10/11. But also make sure "Auto HDR" is not enabled.
 * Enable HDR Monitor support in LE's F1 menu, then simply restart your game.
 * Make sure to also properly configure your HDR brightness in LE's F1 menu, which has a slider for peak brightness, paper white, & UI brightness.
+
+# Dark Souls 2 Lighting Engine
+
+### Does LE support vanilla Dark Souls 2?
+No, only SOTFS.
+
+### Does LE support downgraded versions of SOTFS?**
+For best compatbility please use the latest version from Steam.
+
+### I am encountering flickering on the screen. Especially in bright spots. How do I fix it?
+This can be caused by having overlays enabled like Steam or Geforce Experience enabled. Disabling those should help fix the issue, the mod is currently only compatible with OBS.
 
 ### How do I recover a game crashing on launch? Or enable use of DSR? or use the existing swapchain? or am facing stuttering issues after upgrading to 0.9xx? or use a resolution other than my monitor's native resolution?
 If you are able to access the mod's F1 menu, simply disable `Flip model swapchain`.
