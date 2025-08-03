@@ -1,7 +1,7 @@
 # Dark Souls 2 Lighting Engine
 
 ### Where can I report issues?
-If you encounter any issues, please consult this FAQ first and then if it isn't of any help you may refer to #le-issues. Before creating a new report please check that your issue hasn't been reported already.
+If you encounter any issues, please consult this FAQ first and then if it isn't of any help you may refer to the [Issues](https://github.com/juicermv/le-issues/issues) tab. Before creating a new report please check that your issue hasn't been reported already.
 
 ### Does LE work on pirated copies of the game?
 No.
