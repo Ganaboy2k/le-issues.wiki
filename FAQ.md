@@ -19,6 +19,10 @@ Yes! In order to enable HDR do the following:
 * Enable HDR Monitor support in LE's F1 menu, then simply restart your game.
 * Make sure to also properly configure your HDR brightness in LE's F1 menu, which has a slider for peak brightness, paper white, & UI brightness.
 
+### I have a black sky/screen with text saying I need to have SSAO on max settings even though it already is. What gives?
+If your copy is pirated, this will always happen since pirated copies are not supported. 
+If it isn't, please make sure that you have installed the mod correctly as this usually happens due to the mod's shaders not being loaded in.
+
 # Dark Souls 2 Lighting Engine
 
 ### Does LE support vanilla Dark Souls 2?
