@@ -6,6 +6,9 @@ If you encounter any issues, please consult this FAQ first and then if it isn't 
 ### Does LE work on pirated copies of the game?
 No.
 
+### Is LE compatible with reshade?
+No.
+
 ### How Do I install LE?
 You can find the [[installation instructions]] here in the wiki.
 
